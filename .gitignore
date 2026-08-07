@@ -7,3 +7,20 @@ env/
 
 # VS Code
 .vscode/
+
+# MLflow experiment tracking
+mlruns/
+mlflow_tmp/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# Presentation scripts
+PRESENTATION_SCRIPT.md
