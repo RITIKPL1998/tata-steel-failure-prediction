@@ -19,14 +19,6 @@ Usage:
     reading = sim.generate_failure_reading()
 """
 
-import time 
-
-from typing import Generators, optional
-import time 
-import numpy as np
-import pandas as pd 
-
-
 import time
 from typing import Generator, Optional
 
