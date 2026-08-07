@@ -155,3 +155,5 @@ def probability_timeline(df: pd.DataFrame) -> go.Figure:
     fig.update_layout(**_base_layout("Failure Probability Timeline"), height=220)
     fig.update_yaxes(range=[0, 1], gridcolor=GRID_COLOR, tickformat=".0%")
     return fig
+
+#ritik dewangan
